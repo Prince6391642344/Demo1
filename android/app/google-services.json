@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "824230985709",
+    "project_id": "joylify-eb72f",
+    "storage_bucket": "joylify-eb72f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:824230985709:android:68a431ea6af287286131e4",
+        "android_client_info": {
+          "package_name": "com.joylify"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "824230985709-5vqe6hfn9gb78guevsbargm6d1nm82j0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.joylify",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "824230985709-cf13sl0c9iabcqassmtm04b6d7oavbtd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKaGjecP6jtqOYupuODoGkYLnlNQbIhjg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "824230985709-cf13sl0c9iabcqassmtm04b6d7oavbtd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
